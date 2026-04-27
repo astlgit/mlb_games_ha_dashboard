@@ -1,0 +1,12 @@
+{
+  "manifest_version": 1,
+  "domain": "mlb_games",
+  "name": "MLB Games",
+  "codeowners": ["@yourusername"],
+  "config_flow": true,
+  "documentation": "https://github.com/yourusername/mlb_games",
+  "issue_tracker": "https://github.com/yourusername/mlb_games/issues",
+  "requirements": ["statsapi==0.4.4"],
+  "version": "0.1.0",
+  "homeassistant": "2024.6.0"
+}

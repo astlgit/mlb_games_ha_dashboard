@@ -1,0 +1,11 @@
+{
+  "name": "MLB Games",
+  "codeowners": ["@yourusername"],
+  "content_in_root": false,
+  "description": "Home Assistant integration for tracking MLB games",
+  "domains": ["sensor"],
+  "homeassistant": "2024.6.0",
+  "iot_class": "cloud_polling",
+  "requirements": ["statsapi==0.4.4"],
+  "zip_release": true
+}

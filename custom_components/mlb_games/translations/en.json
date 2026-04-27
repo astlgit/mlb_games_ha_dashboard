@@ -1,0 +1,32 @@
+"""English translations for MLB Games."""
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "MLB Games Configuration",
+                "description": "Select your favorite MLB team to track",
+                "data": {
+                    "team": "MLB Team"
+                }
+            }
+        },
+        "error": {
+            "invalid_team": "Invalid team selection",
+            "api_error": "Error communicating with MLB API"
+        },
+        "abort": {
+            "already_configured": "Team already configured"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "MLB Games Options",
+                "description": "Update your team selection",
+                "data": {
+                    "team": "MLB Team"
+                }
+            }
+        }
+    }
+}
